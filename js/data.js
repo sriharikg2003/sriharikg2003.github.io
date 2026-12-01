@@ -66,6 +66,7 @@ const SITE_DATA = {
       authors: ['Badrinath Singhal', 'Srihari K G', 'Ankit Dhiman', 'Venkatesh Babu Radhakrishnan'],
       venue: 'AAAI 2027',
       year: '2027',
+      image: 'assets/img/pub-sensitivesplat.png',
       links: {}, // project / paper / code — coming soon
     },
     {
