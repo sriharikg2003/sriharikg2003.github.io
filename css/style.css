@@ -572,6 +572,7 @@ a.pub__btn:hover { border-color: var(--accent); color: var(--accent); }
   position: relative;
   margin-left: .4rem;
   padding-left: 2rem;
+  list-style: none;
 }
 .timeline::before {
   content: ''; position: absolute; left: 0; top: 6px; bottom: 6px;
@@ -601,6 +602,24 @@ a.pub__btn:hover { border-color: var(--accent); color: var(--accent); }
 
 .timeline__title { font-size: 1.15rem; margin: .2rem 0 .1rem; }
 .timeline__org { color: var(--text-muted); font-weight: 500; font-size: .95rem; }
+.timeline__details { margin-top: .6rem; }
+.timeline__summary {
+  display: inline-flex; align-items: center; gap: .45rem;
+  cursor: pointer; user-select: none; list-style: none;
+  font-family: var(--font-display); font-size: .8rem; font-weight: 600;
+  letter-spacing: .05em; text-transform: uppercase;
+  color: var(--text-muted); transition: color .2s var(--ease);
+}
+.timeline__summary:hover { color: var(--accent); }
+.timeline__summary::-webkit-details-marker { display: none; }
+.timeline__summary::before {
+  content: '▸'; color: var(--accent); font-size: .85rem;
+  transition: transform .2s var(--ease); display: inline-block;
+}
+.timeline__details[open] > .timeline__summary::before { transform: rotate(90deg); }
+.timeline__item--education .timeline__summary::before { color: var(--accent-2); }
+.timeline__item--education .timeline__summary:hover { color: var(--accent-2); }
+
 .timeline__points { margin-top: .6rem; color: var(--text-muted); font-size: .92rem; }
 .timeline__points li {
   position: relative; padding-left: 1.1rem; margin-bottom: .35rem;

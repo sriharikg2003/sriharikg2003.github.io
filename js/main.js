@@ -215,7 +215,10 @@
         <span class="timeline__period">${t.period}</span>
         <h3 class="timeline__title">${t.title}</h3>
         <span class="timeline__org">${t.org}</span>
-        <ul class="timeline__points">${t.points.map((p) => `<li>${p}</li>`).join('')}</ul>
+        <details class="timeline__details">
+          <summary class="timeline__summary">Highlights</summary>
+          <ul class="timeline__points">${t.points.map((p) => `<li>${p}</li>`).join('')}</ul>
+        </details>
       </li>
     `).join('');
   }
