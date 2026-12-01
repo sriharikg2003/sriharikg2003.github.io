@@ -14,6 +14,10 @@ const SITE_DATA = {
      text: HTML allowed (use <strong> for venues, <a> for links).        */
   news: [
     {
+      date: 'Dec 1, 2026',
+      text: 'Our paper <strong>SensitiveSplat</strong> was accepted at <strong>AAAI 2027</strong>! 💐',
+    },
+    {
       date: 'Jun 18, 2026',
       text: 'Our paper <strong>AdaptiveSplat</strong> was accepted at <strong>ECCV 2026</strong>! 💐',
     },
@@ -57,6 +61,13 @@ const SITE_DATA = {
        image:   optional teaser/thumbnail path.
      ---------------------------------------------------------- */
   publications: [
+    {
+      title: 'SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation',
+      authors: ['Badrinath Singhal', 'Srihari K G', 'Ankit Dhiman', 'Venkatesh Babu Radhakrishnan'],
+      venue: 'AAAI 2027',
+      year: '2027',
+      links: {}, // project / paper / code — coming soon
+    },
     {
       title: 'AdaptiveSplat: Texture Aware Controllable 3D Gaussian Allocation for Feed-Forward Reconstruction',
       authors: ['Badrinath Singhal', 'Srihari K G', 'Sreehari Iyer', 'Ankit Dhiman', 'Venkatesh Babu Radhakrishnan'],
